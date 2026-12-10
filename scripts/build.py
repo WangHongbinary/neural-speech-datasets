@@ -84,7 +84,7 @@ def main():
     if args.check:
         require(target.exists() and target.read_text(encoding='utf-8') == result, 'Current JSON is out of date. Run: python scripts/build.py')
     else:
-        target.write_text(result, encoding='utf-8')
+        target.write_text(result, encoding='utf-8', newline='\n')
     print(f"OK: frozen snapshot verified; current catalog contains {len(json.loads(result)['records'])} records.")
 
 if __name__ == '__main__':
