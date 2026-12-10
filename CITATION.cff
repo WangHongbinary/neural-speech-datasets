@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the review when using this catalog, and cite the original papers when using individual datasets. Specify paper-2026 or the commit used for reproducibility."
+title: "Neural Speech Datasets"
+type: dataset
+authors:
+  - family-names: Wang
+    given-names: Hongbin
+    orcid: "https://orcid.org/0000-0003-4917-8996"
+repository-code: "https://github.com/WangHongbinary/neural-speech-datasets"
+url: "https://wanghongbinary.github.io/neural-speech-datasets/"
+preferred-citation:
+  type: article
+  title: "Decoding Speech from Neural Signals: A Methodological Review"
+  authors:
+    - family-names: Wang
+      given-names: Hongbin
+    - family-names: Cai
+      given-names: Yuxin
+    - family-names: Zeng
+      given-names: Yuan
+    - family-names: Jia
+      given-names: Tianwang
+    - family-names: Wang
+      given-names: Ziwei
+    - family-names: Wu
+      given-names: Dongrui
+  journal: "IEEE Reviews in Biomedical Engineering"
+  year: 2026
+  doi: "10.1109/RBME.2026.3757445"

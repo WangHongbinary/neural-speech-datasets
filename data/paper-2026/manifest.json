@@ -1,0 +1,9 @@
+{
+  "snapshot": "paper-2026",
+  "prepared": "2026-12-10",
+  "sha256": {
+    "datasets.csv": "9396bba2c8f36dd2445a3d180e79e8548c5bc406c7e6fbf61770157eca1de323",
+    "datasets.json": "9c0fc4485c54d6d1680ec27f18a1b42037ea2b26bdfab023582d91accd13bd2b",
+    "info.json": "b46c5f6baf21d8a44d74205af213a2c6c519e4a8e9d5fe0fa1600864e831941e"
+  }
+}

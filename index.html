@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An author-maintained directory of neural speech decoding datasets, with a fixed 2026 review snapshot and an evolving catalog. Search datasets and follow paper and resource links.">
+  <meta name="theme-color" content="#123f3e">
+  <title>Neural Speech Datasets · A research resource</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to dataset catalog</a>
+  <header class="topbar wrap">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">NS</span>Neural Speech Datasets</a>
+    <nav aria-label="Main navigation">
+      <a href="https://doi.org/10.1109/RBME.2026.3757445" target="_blank" rel="noopener noreferrer">Review paper</a>
+      <a href="https://github.com/WangHongbinary/neural-speech-datasets">GitHub</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="hero-text">
+        <p class="eyebrow">A companion to the 2026 IEEE RBME review</p>
+        <h1 id="title">Find the data.<br>Advance neural speech research.</h1>
+        <p class="intro">Explore neural speech decoding datasets across recording modalities, languages, and speech tasks. Follow links to the original papers and dataset resources.</p>
+        <p class="byline">Curated by Hongbin Wang and collaborators · Huazhong University of Science and Technology</p>
+      </div>
+      <aside class="paper-card" aria-label="About this resource">
+        <span class="card-tag">The review</span>
+        <p class="paper-title">Decoding Speech from Neural Signals:<br>A Methodological Review</p>
+        <p>Hongbin Wang, Yuxin Cai, Yuan Zeng, Tianwang Jia, Ziwei Wang, and Dongrui Wu</p>
+        <a href="https://doi.org/10.1109/RBME.2026.3757445" target="_blank" rel="noopener noreferrer">Read the published paper</a>
+        <p class="paper-doi">DOI: 10.1109/RBME.2026.3757445</p>
+      </aside>
+    </section>
+    <section class="catalog-section" id="catalog" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="catalog-heading"><div><p class="eyebrow">Dataset directory</p><h2 id="catalog-title">Explore the catalog</h2></div>
+          <a class="button secondary" id="download" href="data/current/datasets.csv" download>Download CSV</a>
+        </div>
+        <div class="version-line">
+          <div class="version-switch" role="group" aria-label="Catalog version">
+            <button type="button" data-version="current" aria-pressed="true">Latest catalog</button>
+            <button type="button" data-version="paper-2026" aria-pressed="false">Paper snapshot · 2026</button>
+          </div>
+          <p id="updated">Loading catalog…</p>
+        </div>
+        <p class="version-note" id="version-note">The maintained catalog starts with the 78 datasets in Table V of the review.</p>
+        <div class="stats" aria-label="Catalog totals">
+          <div><strong id="count-total">78</strong><span>datasets</span></div>
+          <div><strong id="count-direct">52</strong><span>direct access</span></div>
+          <div><strong id="count-request">26</strong><span>upon request</span></div>
+          <div><strong id="count-modalities">8</strong><span>recording modalities</span></div>
+        </div>
+        <form id="filters" class="filters" role="search" aria-label="Search datasets">
+          <label class="search-field"><span>Search</span><input type="search" name="query" id="search" placeholder="Dataset, keyword, condition, or paper…" autocomplete="off"></label>
+          <label><span>Modality</span><select name="modality" id="modality"><option value="">All modalities</option></select></label>
+          <label><span>Language</span><select name="language" id="language"><option value="">All languages</option></select></label>
+          <label><span>Speech task</span><select name="task" id="task"><option value="">All tasks</option></select></label>
+          <label><span>Access</span><select name="access" id="access"><option value="">All access types</option><option value="direct">Direct access</option><option value="request">Upon request</option></select></label>
+        </form>
+        <div class="results-toolbar">
+          <p id="results" role="status" aria-live="polite">Loading datasets…</p>
+          <div class="toolbar-controls"><button type="button" class="text-button" id="clear">Clear filters</button><label class="sort-label">Sort <select id="sort" aria-label="Sort datasets"><option value="paper">Original order</option><option value="year">Newest first</option><option value="name">Dataset name</option><option value="participants">Participants</option></select></label></div>
+        </div>
+        <div id="error" class="error" hidden role="alert"></div>
+        <div class="table-scroll" role="region" aria-label="Dataset table; scroll horizontally for more columns" tabindex="0">
+          <table>
+            <caption class="sr-only">Neural speech datasets. Open the details below each dataset name for stimuli and the full paper citation.</caption>
+            <thead><tr><th scope="col">Dataset / details</th><th scope="col">Year</th><th scope="col">Modality</th><th scope="col"><abbr title="Number of participants">N.</abbr></th><th scope="col">Condition</th><th scope="col">Language</th><th scope="col">Task</th><th scope="col">Duration</th><th scope="col">Resources</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <p class="empty" id="empty" hidden>No datasets match these filters. Try a broader search or clear the filters.</p>
+        </div>
+        <div class="pagination"><p id="page-info"></p><div><button type="button" class="button secondary" id="prev">Previous</button><button type="button" class="button secondary" id="next">Next</button></div></div>
+        <p class="table-note">† Duration calculated from reported information. “Not reported” corresponds to “/” in the review. N. = number of participants. Dataset year can differ from related-paper year.</p>
+        <p class="table-note">Access categories reflect the review and subsequent documented updates. Resource pages may require registration, an application, or approval. “Access page” is a landing page for an upon-request dataset.</p>
+        <details class="glossary"><summary>Abbreviations and speech tasks</summary><div id="glossary"></div></details>
+      </div>
+    </section>
+    <section class="about wrap" aria-labelledby="about-title">
+      <div><p class="eyebrow">Two versions, one resource</p><h2 id="about-title">A stable reference.<br>Room to keep growing.</h2></div>
+      <div class="about-copy"><p>The <strong>paper snapshot</strong> preserves the review’s 78 dataset entries, their original values, order, and resource URLs. Paper DOI links have been added for convenient navigation. The <strong>latest catalog</strong> can incorporate new datasets, corrected links, and documented updates.</p>
+        <p>This is an author-maintained companion resource. Datasets remain with their original providers; please follow their access conditions and cite the original dataset papers.</p>
+        <a href="https://github.com/WangHongbinary/neural-speech-datasets/issues">Suggest a dataset or report a link</a>
+        <details class="citation"><summary>Cite the review</summary><p>H. Wang, Y. Cai, Y. Zeng, T. Jia, Z. Wang, and D. Wu, “Decoding Speech from Neural Signals: A Methodological Review,” <em>IEEE Reviews in Biomedical Engineering</em>, 2026, doi: <a href="https://doi.org/10.1109/RBME.2026.3757445">10.1109/RBME.2026.3757445</a>.</p><p>When using a dataset, please also cite its original paper. For reproducible catalog citations, specify the snapshot or commit used.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><p>Neural Speech Datasets · Maintained by Hongbin Wang and collaborators</p><a href="https://github.com/WangHongbinary/neural-speech-datasets/blob/main/CHANGELOG.md">Update history</a></footer>
+  <noscript><p class="wrap">JavaScript is needed for interactive search. Download the <a href="data/current/datasets.csv">latest CSV</a> or the <a href="data/paper-2026/datasets.csv">paper snapshot CSV</a>.</p></noscript>
+</body>
+</html>
