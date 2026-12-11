@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the review when using this catalog, and cite the original papers when using individual datasets. Specify paper-2026 or the commit used for reproducibility."
+message: "Please cite the review and the original papers for the datasets you use."
 title: "Neural Speech Datasets"
 type: dataset
 authors:
@@ -7,7 +7,7 @@ authors:
     given-names: Hongbin
     orcid: "https://orcid.org/0000-0003-4917-8996"
 repository-code: "https://github.com/WangHongbinary/neural-speech-datasets"
-url: "https://wanghongbinary.github.io/neural-speech-datasets/"
+url: "https://github.com/WangHongbinary/neural-speech-datasets"
 preferred-citation:
   type: article
   title: "Decoding Speech from Neural Signals: A Methodological Review"
