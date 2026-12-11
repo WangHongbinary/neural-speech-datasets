@@ -106,7 +106,9 @@ N.: number of participants. †: duration calculated from reported information. 
 
 **Tasks:** OS, overt speech; AS, attempted speech; MS, mouthed speech; IA, imagined articulation; IS, inner speech; SP, speech perception.
 
-**Languages:** AR, Arabic; DE, German; EN, English; ES, Spanish; FR, French; NL, Dutch; RU, Russian; ZH, Chinese. **ALS:** amyotrophic lateral sclerosis.
+**Languages:** AR, Arabic; DE, German; EN, English; ES, Spanish; FR, French; NL, Dutch; RU, Russian; ZH, Chinese.
+
+**Conditions:** ALS, amyotrophic lateral sclerosis.
 
 ## Citation
 
