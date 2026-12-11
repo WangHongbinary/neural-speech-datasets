@@ -1,6 +1,6 @@
-# Neural Speech Decoding Datasets
+# Decoding Speech from Neural Signals: A Methodological Review — Dataset Resources
 
-Dataset resources accompanying [Decoding Speech from Neural Signals: A Methodological Review](https://doi.org/10.1109/RBME.2026.3757445), *IEEE Reviews in Biomedical Engineering* (2026).
+Companion dataset resources for the review in *IEEE Reviews in Biomedical Engineering* (2026). [Read the paper](https://doi.org/10.1109/RBME.2026.3757445).
 
 Hongbin Wang, Yuxin Cai, Yuan Zeng, Tianwang Jia, Ziwei Wang, and Dongrui Wu.
 
