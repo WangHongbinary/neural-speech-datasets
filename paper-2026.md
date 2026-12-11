@@ -4,7 +4,7 @@ The 78 datasets listed in Table V of [Decoding Speech from Neural Signals: A Met
 
 Hongbin Wang, Yuxin Cai, Yuan Zeng, Tianwang Jia, Ziwei Wang, and Dongrui Wu.
 
-**78 datasets: 52 direct access and 26 upon request.** [Latest list](README.md)
+**78 datasets: 52 direct access and 26 upon request.** [Latest version](README.md)
 
 Dataset names link to the corresponding papers. The **Data** column links to dataset resources; access pages for upon-request datasets may require an application or approval.
 

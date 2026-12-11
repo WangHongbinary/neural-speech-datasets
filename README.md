@@ -4,11 +4,11 @@ Dataset resources accompanying [Decoding Speech from Neural Signals: A Methodolo
 
 Hongbin Wang, Yuxin Cai, Yuan Zeng, Tianwang Jia, Ziwei Wang, and Dongrui Wu.
 
-**Latest list** · [Publication archive (2026)](paper-2026.md) · [CSV](datasets.csv)
+- **[Latest version](#direct-access)** — **78 datasets** (52 direct access; 26 upon request). Updated as new datasets and resource links become available.
 
-This list is updated as new datasets become available. The publication archive preserves the 78 datasets reported in Table V of the review.
+- **[Publication archive (2026)](paper-2026.md)** — **78 datasets** (52 direct access; 26 upon request). The fixed dataset list from Table V of the published review.
 
-**78 datasets: 52 direct access and 26 upon request.**
+- **[CSV download](datasets.csv)** — **78 datasets**. The latest dataset list in CSV format for download, filtering, and analysis.
 
 Dataset names link to the corresponding papers. The **Data** column links to dataset resources; access pages for upon-request datasets may require an application or approval.
 
